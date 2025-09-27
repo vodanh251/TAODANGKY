@@ -1,0 +1,73 @@
+/* Reset cơ bản */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+/* ===== HEADER ===== */
+.header {
+    display: flex;                  /* dùng flex để chia 2 bên */
+    justify-content: space-between;  /* logo trái, nút phải */
+    align-items: center;
+    padding: 15px 30px;
+    background-color: #1976d2;       /* xanh lam */
+    color: white;
+}
+
+.logo {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.auth-buttons a {
+    margin-left: 10px;
+    padding: 8px 14px;
+    text-decoration: none;
+    border-radius: 5px;
+    color: white;
+}
+
+.btn-register {
+    background-color: #1565c0;
+}
+
+.btn-login {
+    background-color: #444;
+}
+
+/* ===== MAIN ===== */
+.main-content {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+.main-content h1 {
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+/* Banner nằm giữa */
+.banner {
+    text-align: center;
+    margin: 20px 0;
+}
+
+.banner img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+/* ===== FOOTER ===== */
+.footer {
+    text-align: center;
+    padding: 15px 0;
+    background: #f1f1f1;
+    margin-top: 40px;
+}

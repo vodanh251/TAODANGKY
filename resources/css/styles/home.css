@@ -1,0 +1,50 @@
+/* Đảm bảo Bootstrap đã được link trước, file này link sau */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* ===== HEADER ===== */
+.site-header {
+    background-color: #1976d2;      /* màu xanh thanh header */
+    padding: 12px 0;
+    color: #fff;
+}
+.site-header .logo {
+    font-size: 20px;
+    font-weight: bold;
+    color: #fff;
+    text-decoration: none;
+}
+.site-header .auth-buttons a {
+    margin-left: 10px;
+}
+
+/* ===== BANNER ===== */
+.banner {
+    width: 100%;
+    background: #f5f5f5;           /* nền cho vùng banner */
+    text-align: center;             /* căn giữa ảnh */
+    padding: 20px 0;               /* khoảng cách trên dưới */
+}
+.banner img {
+    max-width: 100%;               /* ảnh co giãn theo màn hình */
+    height: auto;
+    border-radius: 6px;
+}
+
+/* ===== NỘI DUNG CHÍNH ===== */
+.home-wrapper .container {
+    margin-top: 20px;
+}
+
+.home-wrapper h1 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 15px;
+}
+
+.home-wrapper p {
+    text-align: center;
+    margin-bottom: 20px;
+}
